@@ -1,0 +1,62 @@
+{
+  "unit": "sweep",
+  "fixed_pfa": 1e-06,
+  "min_radial_speed_mps": 0.5,
+  "beam_half_width_deg": null,
+  "rmin_m": 200.0,
+  "min_height_m": 5.0,
+  "exclude_poor": true,
+  "flights": [
+    "1047vol1_flight7",
+    "1047vol3_flight9",
+    "779vol1_flight4",
+    "779vol2_flight5",
+    "779vol3_flight6",
+    "799vol2_flight14",
+    "828vol3_flight12",
+    "Opt3"
+  ],
+  "n": 1364,
+  "r0_m": 1000.0,
+  "drone_rcs_median_dbsm": -9.7196579,
+  "best_model": "swerling1_ceiling",
+  "models": {
+    "swerling1": {
+      "snr0_db": 10.479325988555235,
+      "log10_pfa": -6.0,
+      "pfa": 1e-06,
+      "pmax": 1.0,
+      "x": [
+        10.479325988555235,
+        -6.0
+      ],
+      "nll": 559.3706209709076,
+      "aic": 1120.7412419418151,
+      "r50_m": 876.3679774291398,
+      "r50_underlying_m": 876.3679774291398,
+      "r50_underlying_ci95_m": [
+        816.8303927555511,
+        948.641415373186
+      ]
+    },
+    "swerling1_ceiling": {
+      "snr0_db": 10.662560727455007,
+      "log10_pfa": -6.0,
+      "pfa": 1e-06,
+      "pmax": 0.9906650588372283,
+      "x": [
+        10.662560727455007,
+        -6.0,
+        4.6646120200804075
+      ],
+      "nll": 557.4227730032628,
+      "aic": 1118.8455460065256,
+      "r50_m": 882.4918176321141,
+      "r50_underlying_m": 885.6606890195737,
+      "r50_underlying_ci95_m": [
+        827.1692583883081,
+        978.2163766509346
+      ]
+    }
+  }
+}
